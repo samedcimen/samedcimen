@@ -1,5 +1,5 @@
 <svg width="810" height="254" viewBox="0 0 810 254" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="baslik">
-  <title id="baslik">Bu hafta kod yazarken: 5 sa 44 dk</title>
+  <title id="baslik">Bu hafta kod yazarken: 4 sa 7 dk</title>
   <style>
     .baslik { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b5cf6; }
     .ozet { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c3d1d9; }
@@ -13,37 +13,37 @@
   </style>
   <rect x="0.5" y="0.5" width="809" height="253" rx="4.5" fill="#0d1117" />
   <text x="25" y="35" class="baslik">Bu Hafta Kod Yazarken</text>
-  <text x="25" y="62" class="ozet">Toplam: 5 sa 44 dk</text>
-  <text x="785" y="62" class="aralik" text-anchor="end">1 Aralık – 7 Aralık</text>
+  <text x="25" y="62" class="ozet">Toplam: 4 sa 7 dk</text>
+  <text x="785" y="62" class="aralik" text-anchor="end">2 Aralık – 8 Aralık</text>
   
     <g class="satir" style="animation-delay:150ms">
       <text x="25" y="100" class="dil">TypeScript</text>
       <rect x="150" y="91" width="485" height="8" rx="4" fill="#30363d" />
       <rect x="150" y="91" width="349.7" height="8" rx="4" fill="#3178c6" class="dolgu" />
-      <text x="785" y="100" class="deger" text-anchor="end">4 sa 8 dk · %72,1</text>
+      <text x="785" y="100" class="deger" text-anchor="end">2 sa 58 dk · %72,1</text>
     </g>
     <g class="satir" style="animation-delay:270ms">
       <text x="25" y="134" class="dil">Python</text>
       <rect x="150" y="125" width="485" height="8" rx="4" fill="#30363d" />
       <rect x="150" y="125" width="32.7" height="8" rx="4" fill="#3572A5" class="dolgu" />
-      <text x="785" y="134" class="deger" text-anchor="end">23 dk · %6,8</text>
+      <text x="785" y="134" class="deger" text-anchor="end">16 dk · %6,8</text>
     </g>
     <g class="satir" style="animation-delay:390ms">
       <text x="25" y="168" class="dil">Markdown</text>
       <rect x="150" y="159" width="485" height="8" rx="4" fill="#30363d" />
       <rect x="150" y="159" width="27.3" height="8" rx="4" fill="#083fa1" class="dolgu" />
-      <text x="785" y="168" class="deger" text-anchor="end">19 dk · %5,6</text>
+      <text x="785" y="168" class="deger" text-anchor="end">13 dk · %5,6</text>
     </g>
     <g class="satir" style="animation-delay:510ms">
       <text x="25" y="202" class="dil">JavaScript</text>
       <rect x="150" y="193" width="485" height="8" rx="4" fill="#30363d" />
       <rect x="150" y="193" width="23.4" height="8" rx="4" fill="#f1e05a" class="dolgu" />
-      <text x="785" y="202" class="deger" text-anchor="end">16 dk · %4,8</text>
+      <text x="785" y="202" class="deger" text-anchor="end">11 dk · %4,8</text>
     </g>
     <g class="satir" style="animation-delay:630ms">
       <text x="25" y="236" class="dil">Other</text>
       <rect x="150" y="227" width="485" height="8" rx="4" fill="#30363d" />
       <rect x="150" y="227" width="21.1" height="8" rx="4" fill="#8b5cf6" class="dolgu" />
-      <text x="785" y="236" class="deger" text-anchor="end">14 dk · %4,3</text>
+      <text x="785" y="236" class="deger" text-anchor="end">10 dk · %4,3</text>
     </g>
 </svg>
