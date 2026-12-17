@@ -19,26 +19,26 @@
     <g class="satir" style="animation-delay:150ms">
       <text x="25" y="100" class="dil">TypeScript</text>
       <rect x="150" y="91" width="485" height="8" rx="4" fill="#ddd" />
-      <rect x="150" y="91" width="348.0" height="8" rx="4" fill="#3178c6" class="dolgu" />
-      <text x="785" y="100" class="deger" text-anchor="end">6 sa 10 dk · %71,8</text>
+      <rect x="150" y="91" width="339.4" height="8" rx="4" fill="#3178c6" class="dolgu" />
+      <text x="785" y="100" class="deger" text-anchor="end">6 sa 1 dk · %70,0</text>
     </g>
     <g class="satir" style="animation-delay:270ms">
       <text x="25" y="134" class="dil">Other</text>
       <rect x="150" y="125" width="485" height="8" rx="4" fill="#ddd" />
-      <rect x="150" y="125" width="115.3" height="8" rx="4" fill="#7c3aed" class="dolgu" />
-      <text x="785" y="134" class="deger" text-anchor="end">2 sa 2 dk · %23,8</text>
+      <rect x="150" y="125" width="72.7" height="8" rx="4" fill="#7c3aed" class="dolgu" />
+      <text x="785" y="134" class="deger" text-anchor="end">1 sa 17 dk · %15,0</text>
     </g>
     <g class="satir" style="animation-delay:390ms">
       <text x="25" y="168" class="dil">Markdown</text>
       <rect x="150" y="159" width="485" height="8" rx="4" fill="#ddd" />
-      <rect x="150" y="159" width="17.9" height="8" rx="4" fill="#083fa1" class="dolgu" />
-      <text x="785" y="168" class="deger" text-anchor="end">19 dk · %3,7</text>
+      <rect x="150" y="159" width="69.2" height="8" rx="4" fill="#083fa1" class="dolgu" />
+      <text x="785" y="168" class="deger" text-anchor="end">1 sa 13 dk · %14,3</text>
     </g>
     <g class="satir" style="animation-delay:510ms">
       <text x="25" y="202" class="dil">Text</text>
       <rect x="150" y="193" width="485" height="8" rx="4" fill="#ddd" />
       <rect x="150" y="193" width="4.0" height="8" rx="4" fill="#7c3aed" class="dolgu" />
-      <text x="785" y="202" class="deger" text-anchor="end">2 dk · %0,5</text>
+      <text x="785" y="202" class="deger" text-anchor="end">2 dk · %0,4</text>
     </g>
     <g class="satir" style="animation-delay:630ms">
       <text x="25" y="236" class="dil">Bash</text>
